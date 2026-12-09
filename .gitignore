@@ -43,3 +43,45 @@ probe/results/*.log
 # Draft docs (not ready to publish)
 docs/DISCUSSION-DRAFT.md
 docs/PR-DRAFT.md
+
+# Private campaign material and licensed source books
+/sources/
+/private/
+/gm-only/
+**/gm-only/
+*gm-only*
+*.pdf
+
+# Local databases and their journals
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# Credentials, API keys, and personal agent configuration
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+credentials.json
+credentials.*.json
+secrets.json
+secrets.*
+api-keys.*
+api_keys.*
+.aws/
+.ssh/
+.config/
+.codex/
+.claude/
+.opencode/
+/opencode.json
+/opencode.jsonc
+/config.local.*
+*.local.json
+*.local.yaml
+*.local.yml
